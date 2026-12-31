@@ -1,0 +1,7 @@
+cutoff_voltage_v,usable_dc_kwh_per_pack,rated_energy_share_pct,reserve_kwh_per_pack,notes
+32,9.28,100.0,0.00,"Battery-side DC reference at 32.0 V RESS BMS lower limit (rated 9.28 kWh / 9.3 kWh nominal)"
+34,9.10,98.1,0.18,"Approximate battery-side DC planning reference"
+36,8.90,95.9,0.38,"Approximate battery-side DC planning reference"
+38,8.65,93.2,0.63,"Approximate battery-side DC planning reference (e.g. 38 V lower cut-off planning point)"
+40,8.35,90.0,0.93,"Approximate battery-side DC planning reference (e.g. 40 V lower cut-off planning point)"
+42,8.00,86.2,1.28,"Approximate battery-side DC planning reference (e.g. 42 V lower cut-off planning point)"
